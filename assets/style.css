@@ -1919,3 +1919,15 @@ p.section-intro {
 .erfolge-gruen .stat-label { color: rgba(255, 255, 255, 0.78); }
 .erfolge-gruen .stats-grid { margin-bottom: 0; }
 .hero-intro { margin: 20px 0 0; color: var(--text-muted); font-size: 1.05rem; max-width: 34em; }
+
+/* Erfolge dunkler (André 12.12.2026): tieferes Waldgrün, flache Kacheln mit 1px-Linien, Messing als Akzent */
+.erfolge-gruen { background: #14281e; }
+.erfolge-gruen .stat-tile,
+.erfolge-gruen .stat-tile-feature {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+}
+.erfolge-gruen .stat-tile::before { left: 28px; right: auto; width: 32px; height: 2px; background: var(--brass); }
+.erfolge-gruen .stat-tile-feature { background: radial-gradient(120% 90% at 0% 0%, rgba(176, 141, 87, 0.14), transparent 60%); }
+.erfolge-gruen .stat-tile:hover { transform: none; }
