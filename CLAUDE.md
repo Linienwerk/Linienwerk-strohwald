@@ -64,7 +64,7 @@ Verpackungsentwicklung bei Lebensmittelherstellern im deutschsprachigen Raum (oh
 - LinkedIn-Link: `https://www.linkedin.com/in/andre-strohwald-verpackungsentwicklung`
 - E-Mail: `andre@strohwald-verpackungsentwicklung.de`
 - Kontaktadresse: Schulhausstrasse 21, 8600 Dübendorf, Schweiz
-- Zahlen im Bereich „Erfolge“ (250 t Karton, +100 t CO₂, 90 % rPET, siebenstellige
+- Zahlen im Bereich „Erfolge“ (250 t Wellpappe, +100 t CO₂, 90 % rPET, siebenstellige
   Einsparung) stammen vom Inhaber; keine Zahlen erfinden oder ergänzen.
 
 ## Offene Punkte (Stand September 2026)
