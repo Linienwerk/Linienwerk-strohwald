@@ -2057,3 +2057,17 @@ p.section-intro {
   .ppwr-linien .process-number.ppwr-year { margin-bottom: 10px; }
   .ppwr-ergebnis-linie .results-list { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Visitenkarte (13.12.2026): Adressen nicht am Bindestrich trennen, Schrift passt sich der Breite an */
+.vcard-contacts a { overflow-wrap: normal; }
+.vcard-domain { white-space: nowrap; }
+@media (max-width: 400px) {
+  .vcard { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 480px) {
+  .vcard-contacts a { font-size: min(0.92rem, calc((100vw - 128px) / 18.6)); }
+}
+@media (max-width: 339px) {
+  .vcard-contacts a { font-size: 0.8rem; overflow-wrap: anywhere; }
+  .vcard-domain { white-space: normal; }
+}
