@@ -2028,3 +2028,13 @@ p.section-intro {
 .detail-linie .leistung-nr { display: block; margin-bottom: 12px; }
 .detail-linie .service-detail-grid p.service-label { font-size: 0.85rem; color: var(--text-muted); font-weight: 600; }
 @media (max-width: 720px) { .detail-linie .service-detail { padding: 28px 0; } }
+
+/* Unterseite Über mich im Stil der Startseite (13.12.2026) */
+.about-linien { gap: 0 48px; }
+.about-linien .about-card { background: transparent; border: 0; border-top: 1px solid var(--text); border-radius: 0; box-shadow: none; padding: 20px 0 8px; overflow: visible; }
+.about-linien .about-card::before { display: none; }
+.about-linien .about-card:hover { transform: none; box-shadow: none; }
+.about-linien .check-list li { padding: 10px 0; border-bottom: 1px solid var(--border); margin: 0; }
+.about-linien .about-subhead { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--text); }
+.about-linien .employer-logos { border-top: 0; }
+.about-linien .about-card > p { flex-wrap: wrap; }
