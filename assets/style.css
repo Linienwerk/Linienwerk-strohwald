@@ -2071,3 +2071,4 @@ p.section-intro {
   .vcard-contacts a { font-size: 0.8rem; overflow-wrap: anywhere; }
   .vcard-domain { white-space: normal; }
 }
+.vcard-hinweis { margin: 16px 0 0; color: var(--text-faint); font-size: 0.82rem; line-height: 1.5; }
