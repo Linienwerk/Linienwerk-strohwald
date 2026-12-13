@@ -1961,7 +1961,7 @@ p.section-intro {
 .ablauf-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
 .ablauf-schritt { border-top: 1px solid var(--text); padding-top: 16px; }
 .ablauf-schritt h3 { font-size: 1.2rem; line-height: 1.3; margin: 10px 0 18px; min-height: 2.6em; }
-.ablauf-foto { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); box-shadow: var(--card-shadow); margin-bottom: 18px; }
+.ablauf-foto { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; border-radius: var(--radius); box-shadow: var(--card-shadow); margin-bottom: 18px; }
 .ablauf-schritt ul { list-style: none; margin: 0; padding: 0; font-size: 0.92rem; color: var(--text-muted); line-height: 1.5; }
 .ablauf-schritt li { padding: 7px 0; border-bottom: 1px solid var(--border); }
 
@@ -1990,7 +1990,6 @@ p.section-intro {
 @media (max-width: 560px) {
   .ablauf-grid { grid-template-columns: 1fr; }
   .ablauf-schritt h3 { min-height: 0; }
-  .ablauf-foto { aspect-ratio: 4 / 3; }
 }
 
 /* Variante C, Feinschliff (13.12.2026): Akkordeon, Kontaktzeile, offene Erfahrung und Packmittel */
