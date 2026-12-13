@@ -2038,3 +2038,21 @@ p.section-intro {
 .about-linien .about-subhead { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--text); }
 .about-linien .employer-logos { border-top: 0; }
 .about-linien .about-card > p { flex-wrap: wrap; }
+
+/* PPWR (13.12.2026): Fristen als Linien, Jahr in Plex Mono */
+.ppwr-linien { gap: 0; border-top: 1px solid var(--text); }
+.ppwr-linien .process-card { display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 32px; background: transparent; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; box-shadow: none; padding: 32px 0; overflow: visible; }
+.ppwr-linien .process-card::before { display: none; }
+.ppwr-linien .process-card:hover { transform: none; box-shadow: none; }
+.ppwr-linien .process-card > * { grid-column: 2; }
+.ppwr-linien .process-number.ppwr-year { grid-column: 1; grid-row: 1 / span 3; width: auto; height: auto; min-width: 0; padding: 0; margin: 0; border-radius: 0; background: none; box-shadow: none; display: block; font: 500 1.5rem/1.2 "IBM Plex Mono", ui-monospace, monospace; color: var(--brass); }
+.ppwr-ergebnis-linie { background: transparent; border: 0; border-top: 1px solid var(--text); border-bottom: 0; border-radius: 0; box-shadow: none; padding: 28px 0 0; }
+.ppwr-ergebnis-linie::before { display: none; }
+.ppwr-ergebnis-linie .results-list { margin: 0; max-width: none; justify-content: start; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
+.ppwr-ergebnis-linie .results-list li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.ppwr-disclaimer { border-radius: 0; border-width: 0 0 0 2px; border-color: var(--brass); }
+@media (max-width: 640px) {
+  .ppwr-linien .process-card { display: block; padding: 28px 0; }
+  .ppwr-linien .process-number.ppwr-year { margin-bottom: 10px; }
+  .ppwr-ergebnis-linie .results-list { grid-template-columns: minmax(0, 1fr); }
+}
