@@ -2021,3 +2021,10 @@ p.section-intro {
   .faq-antwort { padding-right: 0; }
   .kontakt-zeile .container { flex-direction: column; }
 }
+
+/* Unterseite Leistungen im Stil der Startseite (13.12.2026) */
+.detail-linie { gap: 0; border-top: 1px solid var(--text); }
+.detail-linie .service-detail { background: transparent; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; box-shadow: none; padding: 40px 0; }
+.detail-linie .leistung-nr { display: block; margin-bottom: 12px; }
+.detail-linie .service-detail-grid p.service-label { font-size: 0.85rem; color: var(--text-muted); font-weight: 600; }
+@media (max-width: 720px) { .detail-linie .service-detail { padding: 28px 0; } }
