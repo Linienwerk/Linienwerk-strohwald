@@ -20,7 +20,7 @@ Verpackungsentwicklung bei Lebensmittelherstellern im deutschsprachigen Raum (oh
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Startseite: Hero, PPWR-Teaser, Erfolge, Leistungen, Ablauf (4 Schritte: Strategiecheck, Audit-Tag, Angebot, Umsetzung; Anker `#prozess`), FAQ, CTA, Kontakt |
+| `index.html` | Startseite: Hero, Erfolge (Tabelle), Erfahrung, Packmittel, Leistungen (Liste), Ablauf (4 Schritte: Strategiecheck, Audit-Tag, Angebot, Umsetzung; Anker `#prozess`), FAQ (Akkordeon), dunkler CTA mit Zitat (Anker `#kontakt`), Kontaktzeile |
 | `ueber-mich.html` | Lebenslauf, Ausbildung, berufliche Stationen |
 | `leistungen.html` | Sechs Leistungen im Detail (Situation, Vorgehen, Ergebnis); Karten der Startseite verlinken auf die Anker |
 | `ppwr.html` | Landingpage zur EU-Verpackungsverordnung mit Fristen-Zeitplan |

@@ -21,7 +21,8 @@
 <meta name="twitter:image" content="https://strohwald-verpackungsentwicklung.de/assets/images/og-image.jpg?v=20261208" />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="assets/style.css?v=1795900000" />
+<link rel="preload" href="assets/fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/style.css?v=1796000400" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,17 +164,11 @@
   <!-- Hero -->
   <section class="hero">
     <div class="container hero-inner hero-inner--foto">
-      <ul class="hero-symptoms" aria-label="Typische Sätze aus der Produktion">
-        <li>„Die Folie läuft nicht.“</li>
-        <li>„Der neue Karton ist zu weich.“</li>
-        <li>„Die Folie ist zu stumpf.“</li>
-      </ul>
       <div class="hero-text">
         <p class="eyebrow">Für Lebensmittelhersteller</p>
-        <h1>Wenn Verpackungsmaterial, Linie oder Stammdaten nicht mehr zusammenpassen,</h1>
-        <p class="hero-lead">bringe ich das in Einklang.</p>
+        <h1>Wenn Verpackung und Produktion nicht zusammenspielen, <span class="h1-akzent">bringe ich sie zusammen.</span></h1>
 
-        <p class="hero-intro">Verpackungsentwicklung von jemandem, der die Linie kennt: gelernter Bäcker, Lebensmitteltechnologe (B.&nbsp;Sc.) und Verpackungsingenieur (M.&nbsp;Eng.).</p>
+        <p class="hero-intro">Verpackungsentwicklung von jemandem, der die Linie kennt und die SAP-Stammdaten mitdenkt: gelernter Bäcker, Lebensmitteltechnologe (B.&nbsp;Sc.) und Verpackungsingenieur (M.&nbsp;Eng.).</p>
 
         <div class="hero-actions">
           <a href="mailto:andre@strohwald-verpackungsentwicklung.de?subject=Anfrage%20Verpackung" class="btn btn-primary"><svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Anfrage senden</a>
@@ -193,24 +188,15 @@
       <h2>Was Verpackungs&shy;optimierung bringt</h2>
       <p class="section-intro">Ergebnisse aus Projekten meiner bisherigen Anstellung in der Lebensmittelindustrie.</p>
 
-      <div class="stats-grid stats-bento">
-        <div class="stat-tile stat-tile-feature">
-          <div class="stat-value">Einsparung im siebenstelligen Bereich</div>
-          <div class="stat-label">umgesetzt und wiederkehrend, aus Verpackungsoptimierung</div>
-        </div>
-        <div class="stat-tile">
-          <div class="stat-value">250 t</div>
-          <div class="stat-label">Wellpappe pro Jahr eingespart</div>
-        </div>
-        <div class="stat-tile">
-          <div class="stat-value">&gt;&nbsp;100&nbsp;t</div>
-          <div class="stat-label">CO₂-Emissionen pro Jahr reduziert</div>
-        </div>
-        <div class="stat-tile stat-tile-wide">
-          <div class="stat-value">90 %</div>
-          <div class="stat-label">Rezyklatanteil einer PET-Verpackung, umgestellt von Neuware auf rPET</div>
-        </div>
-      </div>
+      <table class="kz-protokoll">
+        <thead><tr><th scope="col">Wert</th><th scope="col">Kennwert</th></tr></thead>
+        <tbody>
+          <tr><td class="kz-wert">250&nbsp;t</td><td>Wellpappe pro Jahr eingespart</td></tr>
+          <tr><td class="kz-wert">+100&nbsp;t</td><td>CO₂-Emissionen pro Jahr reduziert</td></tr>
+          <tr><td class="kz-wert">90&nbsp;%</td><td>Rezyklatanteil einer PET-Verpackung, umgestellt von Neuware auf rPET</td></tr>
+          <tr><td class="kz-wert">7-stellig</td><td>Einsparung aus Verpackungs&shy;optimierung, umgesetzt und wiederkehrend</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
@@ -218,7 +204,7 @@
   <section id="erfahrung">
     <div class="container">
       <h3 class="experience-title">Erfahrung, die in Ihr Projekt einfließt</h3>
-      <div class="experience-grid">
+      <div class="experience-grid erfahrung-linien">
         <div class="experience-card">
           <h4>Inbetriebnahme neuer Verpackungslinien</h4>
           <p>Sie profitieren von Erfahrung aus Anlauf, Einstellung und Abnahme, nicht nur aus der Theorie.</p>
@@ -269,36 +255,36 @@
       <h2>Wobei ich Sie unterstütze</h2>
       <p class="section-intro">Wenn es an der Linie hakt, komme ich zu Ihnen.</p>
 
-      <div class="service-grid">
-        <a class="service-card" href="leistungen.html#audit-tag">
+      <div class="leistung-liste">
+        <a class="leistung-zeile" href="leistungen.html#audit-tag">
+          <span class="leistung-nr">01</span>
           <h3>Audit-Tag vor Ort</h3>
-          <p>Ein Tag in Ihrem Betrieb für einen vorab vereinbarten Bereich, etwa eine Linie oder eine Verpackungsfamilie. Danach erhalten Sie eine schriftliche Maßnahmenliste mit Prioritäten.</p>
-          <span class="service-more">Was Sie bekommen</span>
+          <p>Ein Tag in Ihrem Betrieb für einen vorab vereinbarten Bereich, etwa eine Linie oder eine Verpackungsfamilie. Danach erhalten Sie eine schriftliche Maßnahmenliste mit Prioritäten.<span class="service-more">Was Sie bekommen</span></p>
         </a>
-        <a class="service-card" href="leistungen.html#verpackungsideen">
+        <a class="leistung-zeile" href="leistungen.html#verpackungsideen">
+          <span class="leistung-nr">02</span>
           <h3>Neue Verpackungsideen</h3>
-          <p>Lösungen für Ihr Produkt, die recyclingfähig, maschinengängig und wirtschaftlich sind, von der Idee bis zur Umsetzung.</p>
-          <span class="service-more">Was Sie bekommen</span>
+          <p>Lösungen für Ihr Produkt, die recyclingfähig, maschinengängig und wirtschaftlich sind, von der Idee bis zur Umsetzung.<span class="service-more">Was Sie bekommen</span></p>
         </a>
-        <a class="service-card" href="leistungen.html#ausschreibungen">
+        <a class="leistung-zeile" href="leistungen.html#ausschreibungen">
+          <span class="leistung-nr">03</span>
           <h3>Ausschreibungen</h3>
-          <p>Anforderungsprofil an Packstoff und Packmittel festlegen, Angebote vergleichen, den passenden Lieferanten auswählen, unabhängig und ohne Provisionen.</p>
-          <span class="service-more">Was Sie bekommen</span>
+          <p>Anforderungsprofil an Packstoff und Packmittel festlegen, Angebote vergleichen, den passenden Lieferanten auswählen, unabhängig und ohne Provisionen.<span class="service-more">Was Sie bekommen</span></p>
         </a>
-        <a class="service-card" href="leistungen.html#tests">
+        <a class="leistung-zeile" href="leistungen.html#tests">
+          <span class="leistung-nr">04</span>
           <h3>Tests begleiten &amp; auswerten</h3>
-          <p>Material- und Maschinentests an Ihrer Linie planen und gemeinsam mit Ihrem Team begleiten, Ergebnisse auswerten, Fehlversuche analysieren.</p>
-          <span class="service-more">Was Sie bekommen</span>
+          <p>Material- und Maschinentests an Ihrer Linie planen und gemeinsam mit Ihrem Team begleiten, Ergebnisse auswerten, Fehlversuche analysieren.<span class="service-more">Was Sie bekommen</span></p>
         </a>
-        <a class="service-card" href="leistungen.html#nachhaltigkeit">
+        <a class="leistung-zeile" href="leistungen.html#nachhaltigkeit">
+          <span class="leistung-nr">05</span>
           <h3>Nachhaltigkeit, CO₂ &amp; PPWR</h3>
-          <p>Material- und CO₂-Einsparungen belastbar berechnen und Ihre Verpackungen auf die EU-Verpackungsverordnung vorbereiten.</p>
-          <span class="service-more">Was Sie bekommen</span>
+          <p>Material- und CO₂-Einsparungen belastbar berechnen und Ihre Verpackungen auf die EU-Verpackungsverordnung vorbereiten.<span class="service-more">Was Sie bekommen</span></p>
         </a>
-        <a class="service-card" href="leistungen.html#projektbegleitung">
+        <a class="leistung-zeile" href="leistungen.html#projektbegleitung">
+          <span class="leistung-nr">06</span>
           <h3>End-to-End-Projektbegleitung</h3>
-          <p>Ich begleite Ihr Verpackungsprojekt komplett, von der ersten Analyse bis zur Abnahme an der Linie. Oder ich steige in ein laufendes Projekt ein, wenn intern die Kapazität fehlt.</p>
-          <span class="service-more">Was Sie bekommen</span>
+          <p>Ich begleite Ihr Verpackungsprojekt komplett, von der ersten Analyse bis zur Abnahme an der Linie. Oder ich steige in ein laufendes Projekt ein, wenn intern die Kapazität fehlt.<span class="service-more">Was Sie bekommen</span></p>
         </a>
       </div>
     </div>
@@ -310,55 +296,48 @@
       <h2>So starten wir</h2>
       <p class="section-intro">Vom ersten Gespräch bis zur Umsetzung an Ihrer Linie. Nach jedem Schritt entscheiden Sie, ob es weitergeht.</p>
 
-      <div class="process-block">
-        <div class="process-grid">
-          <div class="process-card">
-            <div class="process-number">01</div>
-            <h3>Strategiecheck</h3>
-            <ul>
-              <li><span class="step-dot" aria-hidden="true"></span> 30 Minuten, kostenlos und unverbindlich</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Sie schildern Ihre Verpackungsfrage</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Wir klären, ob ein Audit-Tag sinnvoll ist oder ein Projekt starten kann</li>
-            </ul>
-            <img class="process-card-photo" src="assets/images/messung-linie.webp" alt="Temperaturmessung an der Verpackungslinie" loading="lazy" />
-          </div>
-          <div class="process-card">
-            <div class="process-number">02</div>
-            <h3>Audit-Tag bei Ihnen</h3>
-            <ul>
-              <li><span class="step-dot" aria-hidden="true"></span> Vorab von Ihnen, soweit vorhanden: Verpackungsliste mit Material und Gewicht, Spezifikationen, erfasste Störungen an der Linie</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Ein Tag an Linie und Lager, gemeinsam mit Ihrem Team</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Zum Abschluss eine erste Einschätzung im Gespräch</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Innerhalb von 5 Arbeitstagen eine schriftliche, priorisierte Maßnahmenliste</li>
-            </ul>
-            <img class="process-card-photo" src="assets/images/verpackung-hand.webp" alt="André Strohwald mit verpackten Brötchen im Lager für Haltbarkeitstests" loading="lazy" />
-          </div>
+      <div class="ablauf-grid">
+        <div class="ablauf-schritt">
+          <span class="ablauf-nr">01</span>
+          <h3>Strategiecheck</h3>
+          <img class="ablauf-foto" src="assets/images/messung-linie.webp" alt="Temperaturmessung an der Verpackungslinie" loading="lazy" />
+          <ul>
+            <li>30 Minuten, kostenlos und unverbindlich</li>
+            <li>Sie schildern Ihre Verpackungsfrage</li>
+            <li>Wir klären, ob ein Audit-Tag sinnvoll ist oder ein Projekt starten kann</li>
+          </ul>
         </div>
-      </div>
-
-      <div class="process-block">
-        <div class="process-grid">
-          <div class="process-card">
-            <div class="process-number">03</div>
-            <h3>Angebot</h3>
-            <ul>
-              <li><span class="step-dot" aria-hidden="true"></span> Projektangebot mit festem Umfang oder Tagessatz für offene Aufgaben</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Leistungsumfang, Zeitplan und Ihre Mitwirkung schriftlich festgehalten</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Sie entscheiden in Ruhe</li>
-            </ul>
-            <img class="process-card-photo" src="assets/images/andre-croissant-900.webp" alt="André Strohwald mit einem Croissant im Brotbeutel" loading="lazy" />
-          </div>
-          <div class="process-card">
-            <div class="process-number">04</div>
-            <h3>Umsetzung an Ihrer Linie</h3>
-            <ul>
-              <li><span class="step-dot" aria-hidden="true"></span> Tests und Materialumstellung gemeinsam mit Ihrem Team</li>
-              <li><span class="step-dot" aria-hidden="true"></span> SAP-Stammdaten und Spezifikationen angepasst</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Technisch auf die Anforderungen der PPWR ausgerichtet</li>
-              <li><span class="step-dot" aria-hidden="true"></span> Abnahme und dokumentierte Übergabe, Ergebnis messbar</li>
-            </ul>
-            <img class="process-card-photo" src="assets/images/dichtheitspruefung.webp" alt="Dichtheitsprüfung einer Verpackung im Vakuum" loading="lazy" />
-          </div>
+        <div class="ablauf-schritt">
+          <span class="ablauf-nr">02</span>
+          <h3>Audit-Tag bei Ihnen</h3>
+          <img class="ablauf-foto" src="assets/images/verpackung-hand.webp" alt="André Strohwald mit verpackten Brötchen im Lager für Haltbarkeitstests" loading="lazy" />
+          <ul>
+            <li>Vorab von Ihnen, soweit vorhanden: Verpackungsliste mit Material und Gewicht, Spezifikationen, erfasste Störungen an der Linie</li>
+            <li>Ein Tag an Linie und Lager, gemeinsam mit Ihrem Team</li>
+            <li>Zum Abschluss eine erste Einschätzung im Gespräch</li>
+            <li>Innerhalb von 5 Arbeitstagen eine schriftliche, priorisierte Maßnahmenliste</li>
+          </ul>
+        </div>
+        <div class="ablauf-schritt">
+          <span class="ablauf-nr">03</span>
+          <h3>Angebot</h3>
+          <img class="ablauf-foto" src="assets/images/andre-croissant-900.webp" alt="André Strohwald mit einem Croissant im Brotbeutel" loading="lazy" />
+          <ul>
+            <li>Projektangebot mit festem Umfang oder Tagessatz für offene Aufgaben</li>
+            <li>Leistungsumfang, Zeitplan und Ihre Mitwirkung schriftlich festgehalten</li>
+            <li>Sie entscheiden in Ruhe</li>
+          </ul>
+        </div>
+        <div class="ablauf-schritt">
+          <span class="ablauf-nr">04</span>
+          <h3>Umsetzung an Ihrer Linie</h3>
+          <img class="ablauf-foto" src="assets/images/dichtheitspruefung.webp" alt="Dichtheitsprüfung einer Verpackung im Vakuum" loading="lazy" />
+          <ul>
+            <li>Tests und Materialumstellung gemeinsam mit Ihrem Team</li>
+            <li>SAP-Stammdaten und Spezifikationen angepasst</li>
+            <li>Technisch auf die Anforderungen der PPWR ausgerichtet</li>
+            <li>Abnahme und dokumentierte Übergabe, Ergebnis messbar</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -370,51 +349,53 @@
       <h2>Häufige Fragen</h2>
       <div class="section-intro"></div>
 
-      <div class="faq-list">
-        <div class="faq-item">
-          <h3>Was kostet der Strategiecheck bzw. die Zusammenarbeit danach?</h3>
-          <p>Der Strategiecheck (30 Minuten) ist kostenlos. Der Audit-Tag ist kostenpflichtig. Den Preis nenne ich Ihnen im Strategiecheck. Danach arbeiten wir je nach Aufgabe auf Tagessatzbasis oder mit einem Projektangebot mit festem Umfang.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Für welche Betriebsgröße lohnt sich das?</h3>
-          <p>Entscheidend ist weniger die Betriebsgröße als die Komplexität und der wirtschaftliche Hebel des Projekts. Besonders sinnvoll ist eine Zusammenarbeit für industrielle Lebensmittelhersteller mit eigener Produktion und wiederkehrenden Verpackungs- oder Materialprojekten.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Arbeiten Sie vor Ort oder remote?</h3>
-          <p>Beides, je nach Aufgabe. Für Audit-Tag, Tests und Abnahmen komme ich an Ihre Linie. Spezifikationen, Abstimmung mit Lieferanten und SAP-Arbeiten erledige ich auch remote. Einsatztage und Reisekosten stimmen wir vorab ab.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Bin ich nach dem Strategiecheck zu etwas verpflichtet?</h3>
-          <p>Nein. Der Strategiecheck ist unverbindlich. Ob es danach weitergeht, entscheiden Sie in Ruhe.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Wie lange binde ich mich?</h3>
-          <p>Nur für das, was wir vereinbaren. Ein Projekt hat einen festen Umfang und endet mit dem Ergebnis. Beim Tagessatz buchen Sie die Tage, die Sie brauchen. Eine Mindestlaufzeit gibt es nicht.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Wie lange dauert es, bis ich eine Lösung habe?</h3>
-          <p>Das hängt vom Projekt ab. Ist die Ausgangslage noch offen, zeigt der Audit-Tag, welcher Zeitrahmen realistisch ist. Bei einem klar umrissenen Projekt steigen wir ohne Audit-Tag ein.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Wie gehen Sie mit vertraulichen Daten und internen Systemen um?</h3>
-          <p>Für jedes Projekt gilt eine vertraglich festgelegte Stillschweigevereinbarung. Ihre Daten, Prozesse und SAP-Systeme werden ausschließlich für die vereinbarte Aufgabe genutzt.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Sind Sie an bestimmte Lieferanten oder Materialhersteller gebunden?</h3>
-          <p>Nein. Ich arbeite unabhängig und nehme keine Provisionen von Lieferanten oder Materialherstellern an. Die Auswahl von Material und Lieferant erfolgt ausschließlich nach Ihrem Interesse.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Was unterscheidet Sie von anderen Verpackungsberatern?</h3>
-          <p>Viele Verpackungen sind auf dem Papier richtig und laufen trotzdem nicht. Ich prüfe Ihre Verpackung deshalb nicht nur anhand von Spezifikationen, sondern dort, wo sie sich bewähren muss: an Ihrer Linie. Gemeinsam mit Ihren Maschinenführern und Ihrer Technik machen wir eine Bestandsaufnahme; die Anlagen bedienen weiterhin Ihre Mitarbeitenden. Als gelernter Bäcker und Lebensmitteltechnologe mit Master in Verpackungstechnik arbeite ich seit über 12 Jahren als Verpackungsingenieur in der Lebensmittelindustrie und bringe Packstoff, Maschine und SAP-Stammdaten zusammen.</p>
-        </div>
+      <div class="faq-akkordeon">
+        <details class="faq-zeile">
+          <summary><h3>Was kostet der Strategiecheck bzw. die Zusammenarbeit danach?</h3></summary>
+          <div class="faq-antwort"><p>Der Strategiecheck (30 Minuten) ist kostenlos. Der Audit-Tag ist kostenpflichtig. Den Preis nenne ich Ihnen im Strategiecheck. Danach arbeiten wir je nach Aufgabe auf Tagessatzbasis oder mit einem Projektangebot mit festem Umfang.</p></div>
+        </details>
+        <details class="faq-zeile">
+          <summary><h3>Für welche Betriebsgröße lohnt sich das?</h3></summary>
+          <div class="faq-antwort"><p>Entscheidend ist weniger die Betriebsgröße als die Komplexität und der wirtschaftliche Hebel des Projekts. Besonders sinnvoll ist eine Zusammenarbeit für industrielle Lebensmittelhersteller mit eigener Produktion und wiederkehrenden Verpackungs- oder Materialprojekten.</p></div>
+        </details>
+        <details class="faq-zeile">
+          <summary><h3>Arbeiten Sie vor Ort oder remote?</h3></summary>
+          <div class="faq-antwort"><p>Beides, je nach Aufgabe. Für Audit-Tag, Tests und Abnahmen komme ich an Ihre Linie. Spezifikationen, Abstimmung mit Lieferanten und SAP-Arbeiten erledige ich auch remote. Einsatztage und Reisekosten stimmen wir vorab ab.</p></div>
+        </details>
+        <details class="faq-zeile">
+          <summary><h3>Bin ich nach dem Strategiecheck zu etwas verpflichtet?</h3></summary>
+          <div class="faq-antwort"><p>Nein. Der Strategiecheck ist unverbindlich. Ob es danach weitergeht, entscheiden Sie in Ruhe.</p></div>
+        </details>
+        <details class="faq-zeile">
+          <summary><h3>Wie lange binde ich mich?</h3></summary>
+          <div class="faq-antwort"><p>Nur für das, was wir vereinbaren. Ein Projekt hat einen festen Umfang und endet mit dem Ergebnis. Beim Tagessatz buchen Sie die Tage, die Sie brauchen. Eine Mindestlaufzeit gibt es nicht.</p></div>
+        </details>
+        <details class="faq-zeile">
+          <summary><h3>Wie lange dauert es, bis ich eine Lösung habe?</h3></summary>
+          <div class="faq-antwort"><p>Das hängt vom Projekt ab. Ist die Ausgangslage noch offen, zeigt der Audit-Tag, welcher Zeitrahmen realistisch ist. Bei einem klar umrissenen Projekt steigen wir ohne Audit-Tag ein.</p></div>
+        </details>
+        <details class="faq-zeile">
+          <summary><h3>Wie gehen Sie mit vertraulichen Daten und internen Systemen um?</h3></summary>
+          <div class="faq-antwort"><p>Für jedes Projekt gilt eine vertraglich festgelegte Stillschweigevereinbarung. Ihre Daten, Prozesse und SAP-Systeme werden ausschließlich für die vereinbarte Aufgabe genutzt.</p></div>
+        </details>
+        <details class="faq-zeile">
+          <summary><h3>Sind Sie an bestimmte Lieferanten oder Materialhersteller gebunden?</h3></summary>
+          <div class="faq-antwort"><p>Nein. Ich arbeite unabhängig und nehme keine Provisionen von Lieferanten oder Materialherstellern an. Die Auswahl von Material und Lieferant erfolgt ausschließlich nach Ihrem Interesse.</p></div>
+        </details>
+        <details class="faq-zeile">
+          <summary><h3>Was unterscheidet Sie von anderen Verpackungsberatern?</h3></summary>
+          <div class="faq-antwort"><p>Viele Verpackungen sind auf dem Papier richtig und laufen trotzdem nicht. Ich prüfe Ihre Verpackung deshalb nicht nur anhand von Spezifikationen, sondern dort, wo sie sich bewähren muss: an Ihrer Linie. Gemeinsam mit Ihren Maschinenführern und Ihrer Technik machen wir eine Bestandsaufnahme; die Anlagen bedienen weiterhin Ihre Mitarbeitenden. Als gelernter Bäcker und Lebensmitteltechnologe mit Master in Verpackungstechnik arbeite ich seit über 12 Jahren als Verpackungsingenieur in der Lebensmittelindustrie und bringe Packstoff, Maschine und SAP-Stammdaten zusammen.</p></div>
+        </details>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="cta-section">
+  <section id="kontakt" class="cta-section cta-gruen">
     <div class="container">
       <h2>Wo hakt es an Ihrer Linie?</h2>
+      <blockquote class="cta-zitat">„Verpackung muss nicht nur nachhaltig sein. Sie muss funktionieren.“</blockquote>
+      <cite class="cta-zitat-von">André Strohwald</cite>
       <p class="cta-sub">Schildern Sie mir kurz Ihre Verpackungsfrage. Ich melde mich persönlich.</p>
       <div class="cta-buttons">
         <a href="mailto:andre@strohwald-verpackungsentwicklung.de?subject=Anfrage%20Verpackung" class="btn btn-primary"><svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Anfrage senden</a>
@@ -426,38 +407,13 @@
     </div>
   </section>
 
-  <!-- Quote -->
-  <section class="quote-section">
-    <div class="container">
-      <blockquote>„Verpackung muss nicht nur nachhaltig sein. Sie muss funktionieren.“</blockquote>
-      <cite>André Strohwald | Strohwald Verpackungsentwicklung</cite>
-    </div>
-  </section>
-
   <!-- Kontakt -->
-  <section id="kontakt" class="contact-section">
+  <section class="kontakt-zeile" aria-label="Kontakt">
     <div class="container">
-      <h2>Sprechen wir über Ihre Linie.</h2>
-      <div class="section-intro"></div>
-
-      <div class="contact-grid">
-        <div class="contact-card">
-          <h3>André Strohwald</h3>
-          <p>Strohwald Verpackungsentwicklung</p>
-          <p>Schulhausstrasse 21<br>8600 Dübendorf, Schweiz</p>
-          <p><a href="https://www.linkedin.com/in/andre-strohwald-verpackungsentwicklung" target="_blank" rel="noopener">LinkedIn-Profil</a></p>
-        </div>
-        <div class="contact-card">
-          <h3>E-Mail</h3>
-          <p><a href="mailto:andre@strohwald-verpackungsentwicklung.de">andre@strohwald-verpackungsentwicklung.de</a></p>
-          <a href="mailto:andre@strohwald-verpackungsentwicklung.de?subject=Anfrage%20Verpackung" class="btn btn-primary btn-small" style="margin-top: 16px;">Anfrage senden</a>
-        </div>
-        <div class="contact-card">
-          <h3>Termin</h3>
-          <p>30 Minuten für Material, Linie und Stammdaten, kostenlos und unverbindlich.</p>
-          <a href="https://calendly.com/strohwald-verpackungsentwicklung/30min" class="btn btn-outline btn-small" style="margin-top: 16px;" target="_blank" rel="noopener">Strategiecheck buchen</a>
-        </div>
-      </div>
+      <p><strong>André Strohwald</strong>, Strohwald Verpackungsentwicklung</p>
+      <p>Schulhausstrasse 21, 8600 Dübendorf, Schweiz</p>
+      <p><a href="mailto:andre@strohwald-verpackungsentwicklung.de">andre@strohwald-verpackungsentwicklung.de</a></p>
+      <p><a href="https://www.linkedin.com/in/andre-strohwald-verpackungsentwicklung" target="_blank" rel="noopener">LinkedIn-Profil</a></p>
     </div>
   </section>
 
