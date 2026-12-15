@@ -1957,6 +1957,8 @@ p.section-intro {
 .leistung-zeile p { margin: 0; color: var(--text-muted); }
 .leistung-zeile .service-more { display: table; margin-top: 8px; color: var(--accent); font-weight: 600; font-size: 0.9rem; border-bottom: 1px solid currentColor; }
 .leistung-zeile:hover h3 { color: var(--accent); }
+.haltung-liste { margin-top: 28px; }
+.haltung-liste .leistung-zeile:hover h3 { color: inherit; }
 
 .ablauf-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
 .ablauf-schritt { border-top: 1px solid var(--text); padding-top: 16px; }
