@@ -1958,12 +1958,12 @@ p.section-intro {
 .leistung-zeile .service-more { display: table; margin-top: 8px; color: var(--accent); font-weight: 600; font-size: 0.9rem; border-bottom: 1px solid currentColor; }
 .leistung-zeile:hover h3 { color: var(--accent); }
 .haltung-liste { margin-top: 40px; }
-.haltung-person { display: flex; gap: 28px; align-items: flex-start; margin-top: 28px; }
-.haltung-person img { width: 150px; height: auto; flex-shrink: 0; border-radius: 4px; }
+.haltung-person { display: flex; gap: 28px; align-items: center; margin-top: 28px; }
+.haltung-person .avatar-ring { width: 120px; height: 120px; }
 .haltung-name { margin: 0 0 8px; font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
 .haltung-titel { list-style: none; margin: 0 0 14px; padding: 0; color: var(--text-muted); line-height: 1.6; }
 .haltung-link { color: var(--accent); font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
-@media (max-width: 600px) { .haltung-person { gap: 16px; } .haltung-person img { width: 100px; } .haltung-name { font-size: 1.25rem; } .haltung-titel { font-size: 0.9rem; } }
+@media (max-width: 600px) { .haltung-person { gap: 16px; } .haltung-person .avatar-ring { width: 96px; height: 96px; } .haltung-name { font-size: 1.25rem; } .haltung-titel { font-size: 0.9rem; } }
 .haltung-liste .leistung-zeile:hover h3 { color: inherit; }
 
 .ablauf-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
