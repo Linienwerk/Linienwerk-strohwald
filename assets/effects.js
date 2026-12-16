@@ -35,7 +35,7 @@
     observer.observe(el);
   });
 
-  // Counts the leading number of a stat ("250 t", "+100 t", "90 %") up to its final value.
+  // Counts the leading number of a stat ("250 t", ">100 t", "90 %") up to its final value.
   function countUp(el) {
     var match = el.textContent.match(/^(\D*)(\d+)(.*)$/);
     if (!match) return;
