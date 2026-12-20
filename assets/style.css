@@ -2019,6 +2019,8 @@ p.section-intro {
 .kontakt-zeile p { margin: 0; }
 .kontakt-zeile strong { color: var(--text); }
 .kontakt-zeile a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+.kontakt-zeile .kontakt-wa { display: inline-flex; align-items: center; gap: 0.35em; white-space: nowrap; }
+.kontakt-zeile .kontakt-wa svg { display: inline-block; width: 1em; height: 1em; flex: none; }
 
 .erfahrung-linien { gap: 0 40px; border-top: 1px solid var(--text); }
 .erfahrung-linien .experience-card { background: transparent; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; padding: 18px 0; }
